@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profil Desa</title>
+  <link rel="stylesheet" href="style.css">
+<link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav>
+    <div class="layar-dalam">
+      <div class="logo">
+        <a href="index.html"><img src="asset/logo.png" alt="Logo Desa"></a>
+        <div class="logo-text">
+          <span class="atas">Destinasi Wisata</span><br>
+          <span class="bawah">Desa Sigedang</span>
+        </div>
+      </div>
+      <div class="tombol-menu">☰</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="profile.html">Profile Desa</a></li>
+        <li><a href="destinasi.html">Destinasi Wisata</a></li>
+        <li><a href="penginapan.html">Penginapan</a></li>
+        <li><a href="umkm.html">UMKM</a></li>
+        <li><a href="#event">Event</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Slideshow -->
+  <section class="slideshow-container">
+    <div class="slide fade">
+      <img src="asset/desa1.png" alt="Gambar 1">
+      <div class="text">Selamat Datang di Sigedang</div>
+    </div>
+    <div class="slide fade">
+      <img src="asset/gambar1.jpg" alt="Gambar 2">
+      <div class="text">Temukan Keindahan Alam</div>
+    </div>
+    <div class="slide fade">
+      <img src="asset/gambar6.jpg" alt="Gambar 3">
+      <div class="text">Nikmati Budaya dan Tradisi</div>
+    </div>
+    <a class="prev" onclick="plusSlides(-1)">&#10094;</a>
+    <a class="next" onclick="plusSlides(1)">&#10095;</a>
+  </section>
+
+  <!-- Profil Desa -->
+  <main>
+    <section id="profile" class="abuabu">
+      <div class="layar-dalam">
+        <h3>Profil Desa Sigedang</h3>
+        <p class="ringkasan">Desa Sigedang terletak di kaki Gunung Sindoro, Kecamatan Kejajar, Wonosobo.</p>
+
+        <!-- Grid Info -->
+        <div class="profile-grid">
+          <div class="profile-card">
+            <h4>Deskripsi</h4>
+            <p>Desa Sigedang berada di lereng Gunung Sindoro dengan dua dusun: Sigedang & Sikatok. Desa ini terkenal dengan lanskap indah, udara sejuk, serta budaya masyarakat yang ramah.</p>
+          </div>
+
+          <div class="profile-card">
+            <h4>Potensi Desa</h4>
+            <p>Mayoritas masyarakat bekerja di bidang pertanian hortikultura (sayur & teh) serta peternakan. Sigedang juga berpotensi menjadi desa wisata unggulan di Kabupaten Wonosobo.</p>
+          </div>
+
+          <div class="profile-card">
+            <h4>Iklim</h4>
+            <p>Suhu siang hari 22-30°C, malam 15-20°C. Sigedang beriklim subtropis pegunungan, dengan curah hujan sedang hingga sangat lebat di musim penghujan.</p>
+          </div>
+
+          <div class="profile-card">
+            <h4>Letak Geografis</h4>
+            <p>Terletak di Kecamatan Kejajar, Kabupaten Wonosobo, Jawa Tengah, pada ketinggian 2316 kaki di kawasan pegunungan Sindoro-Sumbing.</p>
+          </div>
+
+          <div class="profile-card">
+            <h4>Luas Wilayah</h4>
+            <p>Wilayah seluas 1.185 hektar dengan jumlah penduduk 3.322 jiwa, terbagi dalam 1.082 KK, 8 RW, dan 16 RT.</p>
+          </div>
+          <div class="profile-card">
+            <h3  style="text-align: left;">PROFILE</h3>
+            <p>Profil Lengkap Desa Sigedang</p>
+            <h5 style="font-style: italic;"> <a href="https://sigedang.desacantik.id/artikel/2025/8/1/potensi-desa-sigedang">Lihat Selengkapnya --->>>></a></h5>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer id="contact">
+    <div class="layar-dalam">
+      <div>
+        <h5>Kontak</h5>
+        WA: 0812-3456-7890 <br>Email: info@sigedang.com
+      </div>
+      <div>
+        <h5>Sosial Media</h5>
+        Instagram: @sigedang<br>Facebook: fb.com/sigedang
+      </div>
+      <div>
+        <h5>Alamat</h5>
+        Desa Sigedang, Kejajar, Wonosobo
+      </div>
+    </div>
+    <div class="layar-dalam">
+      <div class="copyright">&copy; 2025 KPM UNSIQ Kelompok 37</div>
+    </div>
+  </footer>
+
+  <!-- Script -->
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+  <script src="javascript.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 1000, once: true });
+  </script>
+</body>
+</html>

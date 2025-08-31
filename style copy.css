@@ -1,0 +1,348 @@
+/* ===== FONT & RESET ===== */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+body {
+  background: #fefefe;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* ===== NAVBAR ===== */
+nav {
+  z-index: 1000;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 10px 20px;
+  background: linear-gradient(90deg, #6a11cb, #2575fc);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: 0.3s;
+}
+
+nav .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+nav .logo img {
+  height: 40px;
+}
+
+nav .logo .logo-text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.2;
+  color: #fff;
+}
+
+nav .logo .atas {
+  font-weight: 700;
+  font-size: 16px;
+}
+
+nav .logo .bawah {
+  font-size: 13px;
+}
+
+nav .menu ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav .menu ul li a {
+  color: #fff;
+  text-decoration: none;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+nav .menu ul li a:hover {
+  color: #ffeb3b;
+}
+
+/* Tombol menu mobile */
+.tombol-menu {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+}
+.tombol-menu .garis {
+  height: 3px;
+  background: #fff;
+  margin: 4px 0;
+  width: 25px;
+}
+
+/* ===== HEADER VIDEO ===== */
+header {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+  overflow: hidden;
+}
+
+header video {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  object-fit: cover;
+  z-index: -2;
+}
+
+header .overlay {
+  position: absolute;
+  top: 0; left: 0;
+  width: 100%; height: 100%;
+  background: rgba(0,0,0,0.5);
+  z-index: -1;
+}
+
+header .intro {
+  position: relative;
+  top: 50%;
+  transform: translateY(-50%);
+  text-align: center;
+  color: #fff;
+  padding: 0 20px;
+}
+
+header .intro h3 {
+  font-size: 50px;
+  font-weight: 800;
+  margin-bottom: 15px;
+}
+
+header .intro p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.tombol {
+  background: linear-gradient(90deg, #ff4b2b, #ff416c);
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.tombol:hover {
+  transform: scale(1.05);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* ===== SECTION ===== */
+section {
+  padding: 80px 20px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+section h3 {
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #333;
+  position: relative;
+}
+
+section h3::after {
+  content: "";
+  position: absolute;
+  width: 50px;
+  height: 4px;
+  background: #ff416c;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+  border-radius: 2px;
+}
+
+/* ===== CARD GRID (Destinasi, UMKM, Penginapan) ===== */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: 0.3s;
+  text-align: center;
+}
+
+.card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.card h4 {
+  margin: 15px 0 10px;
+  font-weight: 600;
+}
+
+.card p {
+  padding: 0 15px 20px;
+  font-size: 14px;
+  color: #555;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+/* ===== GALLERY GRID ===== */
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 10px;
+}
+
+.gallery-grid img {
+  width: 100%;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: transform 0.3s ease;
+}
+
+.gallery-grid img:hover {
+  transform: scale(1.1);
+}
+
+/* ===== TESTIMONI ===== */
+.testimoni {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+  justify-content: center;
+}
+
+.testi {
+  background: #fff;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+  flex: 1 1 300px;
+  transition: 0.3s;
+}
+
+.testi:hover {
+  transform: translateY(-5px);
+}
+
+.testi p {
+  font-style: italic;
+  margin-bottom: 10px;
+  color: #555;
+}
+
+/* ===== EVENT ===== */
+.event-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.event-card {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  border-radius: 15px;
+  padding: 20px;
+  color: #333;
+  transition: 0.3s;
+}
+
+.event-card:hover {
+  transform: scale(1.05);
+}
+
+/* ===== SOSIAL MEDIA ===== */
+.sosmed {
+  text-align: center;
+  margin-top: 20px;
+}
+
+.sosmed a {
+  font-size: 24px;
+  margin: 0 10px;
+  color: #2575fc;
+  transition: 0.3s;
+}
+
+.sosmed a:hover {
+  color: #ff416c;
+}
+
+/* ===== FOOTER ===== */
+footer {
+  background: #111;
+  color: #fff;
+  text-align: center;
+  padding: 30px 20px;
+}
+
+footer h5 {
+  font-size: 18px;
+  margin-bottom: 10px;
+}
+
+footer .copyright {
+  margin-top: 20px;
+  font-size: 14px;
+  color: #aaa;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  nav .menu ul {
+    display: none;
+    position: absolute;
+    top: 60px;
+    left: 0;
+    width: 100%;
+    background: #fff;
+    flex-direction: column;
+    text-align: center;
+  }
+  nav .menu ul li a {
+    color: #333;
+    padding: 10px 0;
+    display: block;
+  }
+  .tombol-menu {
+    display: flex;
+  }
+  header .intro h3 {
+    font-size: 28px;
+  }
+  header .intro p {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  header .intro h3 {
+    font-size: 22px;
+  }
+  .card img {
+    height: 160px;
+  }
+}
